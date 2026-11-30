@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bellevuewaterdamagepros.com/sitemap.xml
